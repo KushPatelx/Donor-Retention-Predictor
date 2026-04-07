@@ -13,7 +13,7 @@ Instead of randomly targeting previous donors, NGOs can use this AI-powered syst
 - Donation frequency  
 - Intent  
 
-The core ML model is trained on **10,0000 simulated real-world records** using a **Random Forest Classifier**, capturing complex human behaviors such as tax-saving intent, age brackets, and charity frequency.
+The core ML model is trained on **100,000 simulated real-world records** using a **Random Forest Classifier**, capturing complex human behaviors such as tax-saving intent, age brackets, and charity frequency.
 
 ---
 
@@ -109,7 +109,7 @@ npm run dev
 ## 📊 Machine Learning Model Details
 
 - **Algorithm**: Random Forest Classifier (100 estimators)  
-- **Dataset Size**: 10,000 simulated records  
+- **Dataset Size**: 100,000 simulated records  
 - **Accuracy**: ~68% (realistic, avoids overfitting)  
 - **Recall (Class 1 - Will Donate)**: 77%  
 
