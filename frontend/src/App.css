@@ -1,0 +1,330 @@
+/* ==========================================================
+   1. GENERAL APP STYLING
+   ========================================================== */
+body {
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.app-container {
+  width: 100%; /* Changed from max-width to allow Admin to be full screen */
+  box-sizing: border-box;
+  padding: 40px 20px;
+}
+
+/* ==========================================================
+   2. DONATION PAGE (Centered & Constrained)
+   ========================================================== */
+.donation-page {
+  max-width: 1000px; /* Kept the form centered and neat */
+  margin: 0 auto;
+}
+
+.header-text {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.header-text h1 {
+  font-size: 2.5rem;
+  color: #0a1f2c;
+  margin-bottom: 10px;
+}
+.header-text p {
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.main-content {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+.left-panel,
+.right-panel {
+  flex: 1;
+}
+
+/* Bank Details Card */
+.bank-card {
+  background-color: #2b3d30;
+  color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.bank-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 0;
+}
+.bank-card .label {
+  font-size: 0.8rem;
+  color: #a8b8ad;
+  margin-bottom: 5px;
+  margin-top: 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+.account-no {
+  font-family: monospace;
+  font-size: 1.8rem;
+  letter-spacing: 3px;
+  margin: 5px 0;
+}
+.bank-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 20px;
+}
+
+/* Donation Form Card */
+.form-card {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+.form-card h2 {
+  color: #0a1f2c;
+  font-size: 1.8rem;
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+.subtitle {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 25px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.input-group label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 8px;
+  text-align: left;
+  display: block;
+}
+.input-group input,
+.input-group select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: #ffffff;
+  color: #333333;
+}
+.input-group.row {
+  flex-direction: row;
+  gap: 15px;
+}
+.half-width {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #537a5a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.submit-btn:hover {
+  background-color: #3f5e45;
+}
+.submit-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* ==========================================================
+   3. SURVEY MODAL (With Scrolling Fix)
+   ========================================================== */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 450px;
+  max-width: 90%;
+  color: #2b3d30;
+  max-height: 80vh; /* Prevents modal from going off-screen */
+  overflow-y: auto; /* Adds internal scrollbar */
+}
+.modal-content h2,
+.modal-content p {
+  color: #2b3d30;
+  text-align: center;
+  margin-top: 0;
+}
+.success-text {
+  color: #2b3d30;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+.cancel-btn {
+  flex: 1;
+  padding: 12px;
+  background: #e9ecef;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #333333;
+  font-weight: 600;
+}
+.cancel-btn:hover {
+  background: #dee2e6;
+}
+
+/* ==========================================================
+   4. FULL-WIDTH ADMIN PANEL
+   ========================================================== */
+.admin-container {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border-top: 5px solid #2b3d30;
+  margin: 0 auto;
+  max-width: 1400px; /* Allows it to expand beautifully on large screens */
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.admin-container h2 {
+  color: #0a1f2c;
+  font-weight: 800;
+  font-size: 1.8rem;
+  margin: 0;
+}
+.admin-container .subtitle {
+  color: #444444;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px #e0e0e0;
+}
+.data-table th {
+  background-color: #2b3d30;
+  color: #ffffff;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  padding: 16px 15px;
+  text-align: left;
+}
+.data-table td {
+  color: #222222;
+  font-weight: 500;
+  padding: 16px 15px;
+  border-bottom: 1px solid #eeeeee;
+  text-align: left;
+}
+
+.data-table tbody tr:nth-child(even) {
+  background-color: #f8fcf9;
+}
+.data-table tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+.badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  display: inline-block;
+}
+.badge.yes {
+  background-color: #e6f4ea;
+  color: #1e8e3e;
+}
+.badge.no {
+  background-color: #fce8e6;
+  color: #d93025;
+}
+
+/* ==========================================================
+   5. ULTIMATE FULL SCREEN FIX (For Admin Panel)
+   ========================================================== */
+
+/* Vite ke default #root container ko 100% width do */
+#root {
+  max-width: 100% !important;
+  width: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* App container ko screen ke size ka banao */
+.app-container {
+  max-width: 100% !important;
+  width: 100% !important;
+  padding: 40px 20px !important;
+  box-sizing: border-box;
+}
+
+/* Admin container ki saari limit hata do */
+.admin-container {
+  max-width: 100% !important;
+  width: 100% !important;
+  margin: 0 !important;
+  box-sizing: border-box;
+}
+
+/* Table ke andar text wrap hone do taaki columns sikud sake */
+.data-table th, .data-table td {
+  white-space: normal !important;
+  word-wrap: break-word;
+}

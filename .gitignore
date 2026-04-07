@@ -1,0 +1,15 @@
+# Node
+node_modules/
+.env
+
+# Python / Machine Learning
+__pycache__/
+*.pyc
+processed_donors.csv
+# Note: Hum .pkl (model) upload kar rahe hai taaki koi aur run kar sake, par large CSVs nahi karte.
+
+# OS files
+.DS_Store
+
+#pkl files
+*.pkl
